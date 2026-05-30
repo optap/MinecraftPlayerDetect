@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# YOLO runs output
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (keep best.pt in weights/)
+*.pth
+*.engine
